@@ -1,0 +1,236 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia, 'Times New Roman', Times, serif}
+body{background:#000;color:#f5c400}
+
+.navbar{
+position:fixed;width:100%;top:0;
+display:flex;justify-content:space-between;
+padding:20px 60px;background:#000;z-index:99}
+
+.logo{font-size:30px;font-weight:bold}
+.logo span{color:#f8f800}
+
+nav a{
+margin-left:25px;color:#ffff01;
+text-decoration:none;font-weight:bold}
+
+.nav-cta{color:#0f0f0b}
+
+.hero {
+    height: 100vh;
+    background-image: url("galeri/TAMAN4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+
+.hero{
+height:100vh;
+display:flex;align-items:center;justify-content:center;
+text-align:center;padding:20px}
+
+.hero-title {
+    color: #000;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+    color: #f4f7f1;
+    text-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+    animation: slide 5s infinite;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(10px);
+        opacity: 0.5;
+    }
+50% {
+    transform: translateX(10px);
+    opacity: 1;
+}
+
+100% {
+    transform: translateX(-10px);
+    opacity: 0.5%;
+}
+
+}
+
+h1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, #f3faff, #f1c40f, #e74c3c);
+    opacity: 0.2;
+    z-index: -1;
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% {
+        opacity: 0.2;
+
+    }
+    50% {
+        opacity: 0.5;
+
+    }
+    100% {
+        opacity: 0.2;
+    }
+}
+
+h1:hover {
+    animation: none;
+    transform: scale(1.1);
+    transition: transform 0.5s;
+}
+.hero h1{font-size:52px}
+.hero p{margin:20px 0;font-size:18px}
+
+
+
+
+.btn-primary{
+background:linear-gradient(135deg,#fdec01,#ff7a00);
+padding:18px 45px;border-radius:30px;
+text-decoration:none;color:#000;font-weight:bold}
+
+.trust{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;padding:60px}
+
+.trust-box{
+background:#e6ff04;color:#000;
+padding:30px;text-align:center;font-weight:bold}
+
+section{padding:120px 60px}
+
+.trust-box {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: #0c0e0f;
+    text-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+    animation: slide 5s infinite;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(10px);
+        opacity: 0.5;
+    }
+50% {
+    transform: translateX(10px);
+    opacity: 1;
+}
+
+100% {
+    transform: translateX(-10px);
+    opacity: 0.5%;
+}
+
+}
+
+.trust-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, #f3faff, #f1c40f, #e74c3c);
+    opacity: 0.2;
+    z-index: -1;
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% {
+        opacity: 0.2;
+
+    }
+    50% {
+        opacity: 0.5;
+
+    }
+    100% {
+        opacity: 0.2;
+    }
+}
+
+.trust-box:hover {
+    animation: none;
+    transform: scale(1.1);
+    transition: transform 0.5s;
+}
+h2{text-align:center;color:#ff7a00;margin-bottom:50px;font-size:34px}
+
+.center-text{text-align:center;max-width:800px;margin:auto}
+
+.grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px}
+
+.box{
+background:#f5c400;color:#000;
+padding:45px;text-align:center;font-weight:bold;border-radius:15px}
+
+.pricing{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px}
+
+.price-card{
+background:#0f7d2a;color:#000;
+padding:40px;text-align:center;border-radius:20px}
+
+.highlight{background:#ff7a00}
+
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+
+.port {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #000;
+}
+
+.port img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.port span {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0,0,0,.6);
+    color: #f5c400;
+    font-weight: bold;
+    text-align: center;
+}
+
+.port:hover img {
+    transform: scale(1.1);
+}
+
+.contact-info a{
+display:block;text-align:center;margin-bottom:15px;
+color:#f5c400;text-decoration:none;font-weight:bold}
+
+iframe{width:100%;height:320px;border:none;border-radius:15px}
+
+footer{text-align:center;padding:30px}
